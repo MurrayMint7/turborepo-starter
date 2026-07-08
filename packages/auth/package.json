@@ -1,0 +1,20 @@
+{
+  "name": "@starter/auth",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.23.1"
+  },
+  "devDependencies": {
+    "@starter/config": "workspace:*",
+    "eslint": "^9.29.0",
+    "typescript": "^5.8.3"
+  }
+}

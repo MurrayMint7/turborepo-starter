@@ -1,0 +1,20 @@
+{
+  "name": "@starter/billing",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "stripe": "^18.2.1"
+  },
+  "devDependencies": {
+    "@starter/config": "workspace:*",
+    "eslint": "^9.29.0",
+    "typescript": "^5.8.3"
+  }
+}
