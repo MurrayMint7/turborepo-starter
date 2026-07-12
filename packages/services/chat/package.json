@@ -1,0 +1,26 @@
+{
+  "name": "@starter/chat-service",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@starter/auth": "workspace:*",
+    "@starter/db": "workspace:*",
+    "@starter/validators": "workspace:*"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@starter/eslint-config": "workspace:*",
+    "@starter/typescript-config": "workspace:*",
+    "@starter/vitest-config": "workspace:*",
+    "eslint": "^9.29.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

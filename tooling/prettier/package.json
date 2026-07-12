@@ -1,0 +1,11 @@
+{
+  "name": "@starter/prettier-config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "peerDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

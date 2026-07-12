@@ -1,6 +1,10 @@
 packages:
   - "apps/*"
-  - "packages/*"
+  - "packages/foundations/*"
+  - "packages/services/*"
+  - "packages/features/*"
+  - "packages/compositions/*"
+  - "tooling/*"
 allowBuilds:
-  '@clerk/shared': true
+  esbuild: true
   sharp: true
