@@ -3,15 +3,23 @@
   "private": true,
   "packageManager": "pnpm@11.9.0",
   "scripts": {
+    "boundaries": "node scripts/check-layer-boundaries.mjs",
     "build": "turbo run build",
     "dev": "turbo run dev",
-    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,md,json,css}\"",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,mjs,md,json,css,yml,yaml}\"",
     "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck"
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "verify": "pnpm lint && pnpm boundaries && pnpm test && pnpm typecheck && pnpm build"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@starter/prettier-config": "workspace:*",
+    "@types/node": "^24.0.4",
     "prettier": "^3.6.2",
+    "tailwindcss": "^4.1.11",
     "turbo": "^2.5.4",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
   }
 }

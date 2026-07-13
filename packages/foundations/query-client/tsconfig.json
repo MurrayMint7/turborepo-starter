@@ -1,0 +1,4 @@
+{
+  "extends": "@starter/typescript-config/package.json",
+  "include": ["src"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@starter/github-config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  }
+}
